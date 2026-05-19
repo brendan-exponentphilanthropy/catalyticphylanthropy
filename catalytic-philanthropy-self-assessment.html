@@ -1487,10 +1487,10 @@ function showResults() {
   }).join('');
 
   const deepDivePages = [
-    '/part-1-leadership-virtues',
-    '/part-2-key-skills',
-    '/part-3-core-practices',
-    '/part-4-the-catalysts'
+    '/leadership-virtues',
+    '/key-skills',
+    '/core-practices',
+    '/the-catalysts'
   ];
 
   rp.innerHTML = `
@@ -1640,7 +1640,7 @@ function renderBenchmark(data) {
 function selectStartingPoint(partNum, btn) {
   document.querySelectorAll('.starting-point-btn').forEach(b => b.classList.remove('selected'));
   btn.classList.add('selected');
-  const pages = ['/part-1-leadership-virtues','/part-2-key-skills','/part-3-core-practices','/part-4-the-catalysts'];
+  const pages = ['/leadership-virtues','/key-skills','/core-practices','/the-catalysts'];
   const wrap = document.getElementById('spCtaWrap');
   const ctaBtn = document.getElementById('spCtaBtn');
   ctaBtn.href = pages[partNum-1];
