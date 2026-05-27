@@ -159,6 +159,19 @@ nav{
 .page-nav-btn.next:hover{opacity:0.88;transform:translateY(-1px);}
 .page-nav-btn.report{color:var(--blue);border:2px solid var(--blue);background:#fff;}
 .page-nav-btn.report:hover{background:var(--blue);color:#fff;}
+/* Blog Section */
+.blog-section{margin-top:2rem;}
+.blog-section-label{font-size:0.72rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--slate);margin-bottom:1.25rem;display:flex;align-items:center;gap:0.6rem;}
+.blog-section-label::before{content:'';display:block;width:20px;height:1px;background:var(--slate);}
+.blog-cards{display:flex;flex-direction:column;gap:1rem;}
+.blog-card{background:var(--white);border:1px solid var(--mist);border-radius:10px;padding:1.5rem;cursor:pointer;transition:all 0.25s;text-decoration:none;color:inherit;display:block;}
+.blog-card:hover{border-color:var(--part-color);box-shadow:0 4px 16px rgba(0,0,0,0.08);transform:translateX(4px);}
+.blog-card-date{font-size:0.7rem;color:var(--part-color);font-weight:600;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:0.4rem;}
+.blog-card-title{font-family:var(--serif);font-size:1.05rem;font-weight:700;color:var(--charcoal);line-height:1.3;margin-bottom:0.5rem;}
+.blog-card-excerpt{font-size:0.85rem;color:var(--slate);line-height:1.6;}
+.blog-card-cta{display:inline-flex;align-items:center;gap:0.4rem;margin-top:0.75rem;font-size:0.78rem;font-weight:600;color:var(--part-color);text-transform:uppercase;letter-spacing:0.1em;}
+.blog-card-cta::after{content:'→';transition:transform 0.2s;}
+.blog-card:hover .blog-card-cta::after{transform:translateX(4px);}
 .breadcrumb{
   padding:0.75rem 6vw;font-size:0.75rem;color:var(--slate);
   display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;
@@ -284,6 +297,25 @@ footer a{color:var(--green);text-decoration:none;}
     <ul><li><span>The 2026 FOMR found that 76% of foundations maintain authentic community relationships — read the full Key Skills section in <a href="/catalytic-philanthropy-2026#skills">Catalytic Philanthropy in 2026</a> for benchmarks and context.</span></li><li>Attend an Exponent Philanthropy program focused on relationship-building and community engagement.</li><li>Use the Member Directory to connect with funders who have invested deeply in landscape scanning.</li></ul>
   </div>
 
+</div>
+
+<!-- From the Blog -->
+<div class="blog-section">
+  <div class="blog-section-label">From the Blog</div>
+  <div class="blog-cards">
+    <a class="blog-card" href="https://exponentphilanthropy.org/blog/catalytic-philanthropy-skills-a-case-study-of-relationship-driven-change/" target="_blank">
+      <div class="blog-card-date">Oct 3, 2025</div>
+      <div class="blog-card-title">Catalytic Philanthropy Skills: A Case Study of Relationship-Driven Change</div>
+      <div class="blog-card-excerpt">Strong relationships are at the heart of catalytic grantmaking. This case study explores how one lean funder leveraged deep community knowledge and authentic partnerships to generate far greater impact than their grant dollars alone could achieve.</div>
+      <div class="blog-card-cta">Read full post</div>
+    </a>
+    <a class="blog-card" href="https://exponentphilanthropy.org/blog/reflections-on-participatory-grantmaking-from-a-retiring-executive-director/" target="_blank">
+      <div class="blog-card-date">Oct 21, 2025</div>
+      <div class="blog-card-title">Reflections on Participatory Grantmaking from a Retiring Executive Director</div>
+      <div class="blog-card-excerpt">After decades of philanthropic leadership, one executive director reflects on the shift to participatory grantmaking — sharing what it takes to truly center community voices in funding decisions and what she wishes she'd done sooner.</div>
+      <div class="blog-card-cta">Read full post</div>
+    </a>
+  </div>
 </div>
 
 <!-- Page navigation -->

@@ -161,6 +161,19 @@ nav{
 .page-nav-btn.next:hover{opacity:0.88;transform:translateY(-1px);}
 .page-nav-btn.report{color:var(--blue);border:2px solid var(--blue);background:#fff;}
 .page-nav-btn.report:hover{background:var(--blue);color:#fff;}
+/* Blog Section */
+.blog-section{margin-top:2rem;}
+.blog-section-label{font-size:0.72rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--slate);margin-bottom:1.25rem;display:flex;align-items:center;gap:0.6rem;}
+.blog-section-label::before{content:'';display:block;width:20px;height:1px;background:var(--slate);}
+.blog-cards{display:flex;flex-direction:column;gap:1rem;}
+.blog-card{background:var(--white);border:1px solid var(--mist);border-radius:10px;padding:1.5rem;cursor:pointer;transition:all 0.25s;text-decoration:none;color:inherit;display:block;}
+.blog-card:hover{border-color:var(--part-color);box-shadow:0 4px 16px rgba(0,0,0,0.08);transform:translateX(4px);}
+.blog-card-date{font-size:0.7rem;color:var(--part-color);font-weight:600;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:0.4rem;}
+.blog-card-title{font-family:var(--serif);font-size:1.05rem;font-weight:700;color:var(--charcoal);line-height:1.3;margin-bottom:0.5rem;}
+.blog-card-excerpt{font-size:0.85rem;color:var(--slate);line-height:1.6;}
+.blog-card-cta{display:inline-flex;align-items:center;gap:0.4rem;margin-top:0.75rem;font-size:0.78rem;font-weight:600;color:var(--part-color);text-transform:uppercase;letter-spacing:0.1em;}
+.blog-card-cta::after{content:'→';transition:transform 0.2s;}
+.blog-card:hover .blog-card-cta::after{transform:translateX(4px);}
 .breadcrumb{
   padding:0.75rem 6vw;font-size:0.75rem;color:var(--slate);
   display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;
@@ -293,6 +306,31 @@ footer a{color:var(--green);text-decoration:none;}
     <ul><li><span>Read the <a href="/catalytic-philanthropy-2026#catalysts">Catalytic Philanthropy in 2026</a> report's section on The Catalysts for full benchmark data.</span></li><li>Explore Exponent Philanthropy's resources on advocacy, collaboration, and nongrant strategies.</li><li>Attend a program focused on amplifying impact through connection and collaboration.</li></ul>
   </div>
 
+</div>
+
+<!-- From the Blog -->
+<div class="blog-section">
+  <div class="blog-section-label">From the Blog</div>
+  <div class="blog-cards">
+    <a class="blog-card" href="https://exponentphilanthropy.org/blog/the-catalysts-in-action-connecting-collaborating-championing-and-advocating-for-systemic-change/" target="_blank">
+      <div class="blog-card-date">Dec 2, 2025</div>
+      <div class="blog-card-title">The Catalysts in Action: Connecting, Collaborating, Championing, and Advocating</div>
+      <div class="blog-card-excerpt">Catalytic Philanthropy encourages funders to build deeper relationships and leverage all their assets — not just grant dollars — to spark lasting change. This case study shows what it looks like when all four catalysts work together for systemic impact.</div>
+      <div class="blog-card-cta">Read full post</div>
+    </a>
+    <a class="blog-card" href="https://exponentphilanthropy.org/blog/ghosting-grantees-isnt-a-strategy-conscious-uncoupling-for-funders/" target="_blank">
+      <div class="blog-card-date">Feb 12, 2026</div>
+      <div class="blog-card-title">Ghosting Grantees Isn't a Strategy: Conscious Uncoupling for Funders</div>
+      <div class="blog-card-excerpt">What does it actually mean to champion your grantees? A nonprofit perspective on how funders can end funding relationships with the same care and transparency they invest in building them.</div>
+      <div class="blog-card-cta">Read full post</div>
+    </a>
+    <a class="blog-card" href="https://exponentphilanthropy.org/blog/what-if-young-people-helped-shape-your-grantmaking/" target="_blank">
+      <div class="blog-card-date">Apr 1, 2026</div>
+      <div class="blog-card-title">What If Young People Helped Shape Your Grantmaking?</div>
+      <div class="blog-card-excerpt">Young people are engaging in philanthropy in ways that strengthen their communities and shape their own futures. For lean funders looking to deepen connections, youth philanthropy is a powerful — and often overlooked — catalyst strategy.</div>
+      <div class="blog-card-cta">Read full post</div>
+    </a>
+  </div>
 </div>
 
 <!-- Page navigation -->
