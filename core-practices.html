@@ -174,6 +174,19 @@ nav{
 .blog-card-cta{display:inline-flex;align-items:center;gap:0.4rem;margin-top:0.75rem;font-size:0.78rem;font-weight:600;color:var(--part-color);text-transform:uppercase;letter-spacing:0.1em;}
 .blog-card-cta::after{content:'→';transition:transform 0.2s;}
 .blog-card:hover .blog-card-cta::after{transform:translateX(4px);}
+/* ── SECTION LAYOUT (2026-style) ── */
+.fw-section{padding:5rem 6vw;}
+.fw-section.white{background:var(--white);}
+.fw-section.tinted{background:var(--part-light);}
+.section-eyebrow{font-size:0.72rem;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:var(--part-color);margin-bottom:0.75rem;display:flex;align-items:center;gap:0.75rem;}
+.section-eyebrow::before{content:'';display:block;width:30px;height:2px;background:var(--part-color);}
+.section-title{font-family:var(--serif);font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;line-height:1.2;color:var(--charcoal);margin-bottom:1.5rem;}
+.section-title em{font-style:italic;color:var(--part-color);}
+.section-lead{font-size:1.05rem;color:var(--slate);line-height:1.8;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;}
+.two-col-3-2{display:grid;grid-template-columns:3fr 2fr;gap:4rem;align-items:start;}
+@media(max-width:768px){.two-col,.two-col-3-2{grid-template-columns:1fr;}}
+.subsection-title{font-family:var(--serif);font-size:1.3rem;font-weight:700;color:var(--charcoal);margin:2.5rem 0 0.5rem;padding-bottom:0.5rem;border-bottom:2px solid var(--part-light);}
 .breadcrumb{
   padding:0.75rem 6vw;font-size:0.75rem;color:var(--slate);
   display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;
@@ -244,92 +257,87 @@ footer a{color:var(--green);text-decoration:none;}
   </div>
 </div>
 
-<!-- Content -->
-<div class="content">
-
-  <p class="intro-text">The core practices of Catalytic Philanthropy help create a strong base and give clear direction to your philanthropy. Developing them doesn't happen overnight — it takes time, effort, hard conversations, and practice to build these practices into your work.</p>
-
-  <div class="quote-box" style="border-color:#345290;background:#edf4fd;">
-    <p class="quote-text">"The core practices help us recognize that the needs of the fields in which we are working should drive philanthropy. We regularly invite grantees to board meetings, fund and plan convenings, and make in-person site visits. We adjust our grantmaking to the real gaps and opportunities the experts — grantees — help us understand."</p>
-    <cite class="quote-attr">— Catalytic Leader, Exponent Philanthropy Member</cite>
-  </div>
-
-  <h2 class="section-heading">Reflection Prompts</h2>
-  <p class="intro-para">Take time to reflect on these prompts and develop these core practices:</p>
-  <div class="reflect-list">
-    
-        <div class="reflect-item">
-          <div class="reflect-label" style="color:#345290;">Focus</div>
-          <p class="reflect-text">Your foundation will benefit by focusing tightly on an issue, even with a portion of your resources, whether your focus is on a certain population, problem, opportunity, strategy, or specific community. Focusing empowers Catalytic Leaders to develop knowledge, relationships, and insight over time – to go on a journey. Ask yourself:</p>
-          <ul class="reflect-questions">
-            <li>Along this journey, you are likely to discover specific roles you can play that are needed to help move an issue forward. What is your work's focus?</li>
-            <li>If you are not focused, what would it take to be more so?</li>
-          </ul>
-        </div>
-        <div class="reflect-item">
-          <div class="reflect-label" style="color:#345290;">Center Equity</div>
-          <p class="reflect-text">Equity touches on every aspect of a foundation’s work. Before trying to deepen equity efforts, first look internally. Ask yourself:</p>
-          <ul class="reflect-questions">
-            <li>How do your organization's policies, practices, and culture reinforce or challenge inequities?</li>
-            <li>Is your board diverse? Does everyone have the space and power to show up as their full selves?</li>
-          </ul>
-        </div>
-        <div class="reflect-item">
-          <div class="reflect-label" style="color:#345290;">Get Out of the Office</div>
-          <p class="reflect-text">Getting out from behind your desk and into the community you serve is a key practice to inform your work. Take time to reflect on the past month and ask yourself: </p>
-          <ul class="reflect-questions">
-            <li>How much of your time did you spend at the office last month compared with conversations with grantees and community members?</li>
-            <li>What would your work look like if you streamlined processes to make more time for community connections?</li>
-          </ul>
-        </div>
-        <div class="reflect-item">
-          <div class="reflect-label" style="color:#345290;">Give Long-Term, Flexible Grants</div>
-          <p class="reflect-text">When funders give multi-year, general operating support, they help sustain a nonprofit’s mission rather than specific programs or projects. Too often, funders shy away from giving these grants because they can’t “measure” the impact these grants create. Instead of looking to measure the impact of your specific grant, ask yourself:</p>
-          <ul class="reflect-questions">
-            <li>Is this grantee still running high-quality programs that benefit our community?</li>
-            <li>Are we building the grantee's organizational capacity by providing flexible funding?</li>
-          </ul>
-        </div>
-  </div>
-
-  
-      <div class="quote-box" style="border-color:#345290;background:#edf4fd;">
-        <p class="quote-text">"The core practices of Catalytic Philanthropy contribute significantly to setting the stage for a more substantial philanthropic impact. An engaged, connected, hands-on approach provides invaluable insights, builds personal relationships, and increases empathy and understanding. At the foundation, we continue the practice of spending the majority of our time outside of the office to learn from our community stakeholders and create trusting relationships with our partners."</p>
-        <cite class="quote-attr">— Tina Kimbrough, Executive Director, The Nord Family Foundation</cite>
+<!-- Section 1: Introduction -->
+<div class=”fw-section white”>
+  <div class=”two-col-3-2”>
+    <div>
+      <div class=”section-eyebrow”>The Leaves</div>
+      <h2 class=”section-title”>From Paperwork <em>to Purpose</em></h2>
+      <p class=”section-lead”>The core practices of Catalytic Philanthropy help create a strong base and give clear direction to your philanthropy. Developing them doesn’t happen overnight — it takes time, effort, hard conversations, and practice to build these practices into your work.</p>
+      <div class=”quote-box” style=”border-color:#345290;background:#edf4fd;”>
+        <p class=”quote-text”>”The core practices help us recognize that the needs of the fields in which we are working should drive philanthropy. We regularly invite grantees to board meetings, fund and plan convenings, and make in-person site visits. We adjust our grantmaking to the real gaps and opportunities the experts — grantees — help us understand.”</p>
+        <cite class=”quote-attr”>— Catalytic Leader, Exponent Philanthropy Member</cite>
       </div>
 
-  <p class="closing-text">As you continue your catalytic journey, these core practices will guide and shape your work. Take time to routinely reflect on these practices and embrace opportunities to build them into your philanthropy.</p>
+      <h3 class=”subsection-title”>Reflection Prompts</h3>
+      <p style=”font-size:0.92rem;color:var(--slate);line-height:1.75;margin-bottom:1.25rem;”>Take time to reflect on these prompts and develop these core practices:</p>
+      <div class=”reflect-list”>
+          <div class=”reflect-item”>
+            <div class=”reflect-label” style=”color:#345290;”>Focus</div>
+            <p class=”reflect-text”>Your foundation will benefit by focusing tightly on an issue, even with a portion of your resources, whether your focus is on a certain population, problem, opportunity, strategy, or specific community. Focusing empowers Catalytic Leaders to develop knowledge, relationships, and insight over time – to go on a journey. Ask yourself:</p>
+            <ul class=”reflect-questions”>
+              <li>Along this journey, you are likely to discover specific roles you can play that are needed to help move an issue forward. What is your work’s focus?</li>
+              <li>If you are not focused, what would it take to be more so?</li>
+            </ul>
+          </div>
+          <div class=”reflect-item”>
+            <div class=”reflect-label” style=”color:#345290;”>Center Equity</div>
+            <p class=”reflect-text”>Equity touches on every aspect of a foundation’s work. Before trying to deepen equity efforts, first look internally. Ask yourself:</p>
+            <ul class=”reflect-questions”>
+              <li>How do your organization’s policies, practices, and culture reinforce or challenge inequities?</li>
+              <li>Is your board diverse? Does everyone have the space and power to show up as their full selves?</li>
+            </ul>
+          </div>
+          <div class=”reflect-item”>
+            <div class=”reflect-label” style=”color:#345290;”>Get Out of the Office</div>
+            <p class=”reflect-text”>Getting out from behind your desk and into the community you serve is a key practice to inform your work. Take time to reflect on the past month and ask yourself: </p>
+            <ul class=”reflect-questions”>
+              <li>How much of your time did you spend at the office last month compared with conversations with grantees and community members?</li>
+              <li>What would your work look like if you streamlined processes to make more time for community connections?</li>
+            </ul>
+          </div>
+          <div class=”reflect-item”>
+            <div class=”reflect-label” style=”color:#345290;”>Give Long-Term, Flexible Grants</div>
+            <p class=”reflect-text”>When funders give multi-year, general operating support, they help sustain a nonprofit’s mission rather than specific programs or projects. Too often, funders shy away from giving these grants because they can’t “measure” the impact these grants create. Instead of looking to measure the impact of your specific grant, ask yourself:</p>
+            <ul class=”reflect-questions”>
+              <li>Is this grantee still running high-quality programs that benefit our community?</li>
+              <li>Are we building the grantee’s organizational capacity by providing flexible funding?</li>
+            </ul>
+          </div>
+      </div>
 
-  <div class="tips-box">
-    <div class="tips-title">Begin the Conversation</div>
-    <ul><li>Ask key decision makers: Do we have a clear enough focus to develop genuine expertise? What would it take to become truly knowledgeable in our areas of funding?</li><li>Review your last 12 months of grants: what percentage were multiyear? What percentage were general operating support?</li><li>Schedule a conversation specifically about equity: how are your internal policies, hiring practices, and board composition reflecting your values?</li></ul>
-  </div>
+      <div class=”quote-box” style=”border-color:#345290;background:#edf4fd;”>
+        <p class=”quote-text”>”The core practices of Catalytic Philanthropy contribute significantly to setting the stage for a more substantial philanthropic impact. An engaged, connected, hands-on approach provides invaluable insights, builds personal relationships, and increases empathy and understanding. At the foundation, we continue the practice of spending the majority of our time outside of the office to learn from our community stakeholders and create trusting relationships with our partners.”</p>
+        <cite class=”quote-attr”>— Tina Kimbrough, Executive Director, The Nord Family Foundation</cite>
+      </div>
+      <p class=”closing-text”>As you continue your catalytic journey, these core practices will guide and shape your work. Take time to routinely reflect on these practices and embrace opportunities to build them into your philanthropy.</p>
 
-  <div class="tips-box">
-    <div class="tips-title">Deepen Your Knowledge</div>
-    <ul><li><span>The 2026 FOMR found that 63% of foundations have streamlined grant applications and 55% have simplified reporting — explore the full data in <a href="/catalytic-philanthropy-2026#practices">Catalytic Philanthropy in 2026</a>.</span></li><li><span>Read Exponent Philanthropy's publication <a href="https://exponentphilanthropy.org/publication/how-grantees-think-funders-should-improve/" target="_blank"><em>How Lean Funders Build Stronger Relationships With Grantees</em></a>.</span></li><li>Attend an Exponent Philanthropy program on equity-centered grantmaking.</li></ul>
-  </div>
+      <div class=”tips-box”>
+        <div class=”tips-title”>Begin the Conversation</div>
+        <ul><li>Ask key decision makers: Do we have a clear enough focus to develop genuine expertise? What would it take to become truly knowledgeable in our areas of funding?</li><li>Review your last 12 months of grants: what percentage were multiyear? What percentage were general operating support?</li><li>Schedule a conversation specifically about equity: how are your internal policies, hiring practices, and board composition reflecting your values?</li></ul>
+      </div>
+      <div class=”tips-box”>
+        <div class=”tips-title”>Deepen Your Knowledge</div>
+        <ul><li><span>The 2026 FOMR found that 63% of foundations have streamlined grant applications and 55% have simplified reporting — explore the full data in <a href=”/catalytic-philanthropy-2026#practices”>Catalytic Philanthropy in 2026</a>.</span></li><li><span>Read Exponent Philanthropy’s publication <a href=”https://exponentphilanthropy.org/publication/how-grantees-think-funders-should-improve/” target=”_blank”><em>How Lean Funders Build Stronger Relationships With Grantees</em></a>.</span></li><li>Attend an Exponent Philanthropy program on equity-centered grantmaking.</li></ul>
+      </div>
+    </div>
 
-</div>
-
-<!-- From the Blog -->
-<div style="display:grid;grid-template-columns:3fr 2fr;gap:2rem;align-items:start;">
-  <div></div>
-  <div class="blog-section" style="margin-top:0;">
-    <div class="blog-section-label">From the Blog</div>
-    <div class="blog-cards">
-      <a class="blog-card" href="https://exponentphilanthropy.org/blog/5-steps-to-create-impactful-mission-driven-grantmaking/" target="_blank">
-        <div class="blog-card-date">Oct 9, 2025</div>
-        <div class="blog-card-title">5 Steps to Create Impactful, Mission-Driven Grantmaking</div>
-        <div class="blog-card-excerpt">From streamlining applications to aligning grantmaking with your values, this practical guide walks lean funders through five concrete steps to build a grantmaking practice that creates real, lasting impact for the communities you serve.</div>
-        <div class="blog-card-cta">Read full post</div>
-      </a>
-      <a class="blog-card" href="https://exponentphilanthropy.org/blog/catalytic-philanthropy-practices-a-case-study-of-philanthropys-role-in-policy-change/" target="_blank">
-        <div class="blog-card-date">Nov 4, 2025</div>
-        <div class="blog-card-title">Catalytic Philanthropy Practices: A Case Study of Philanthropy's Role in Policy Change</div>
-        <div class="blog-card-excerpt">How does a small foundation move policy? Through focused grantmaking, deep relationships, and a willingness to take calculated risks. This case study illustrates how core practices like multiyear funding and trust-based approaches helped drive meaningful policy change.</div>
-        <div class="blog-card-cta">Read full post</div>
-      </a>
+    <div class=”blog-section” style=”margin-top:0;position:sticky;top:84px;”>
+      <div class=”blog-section-label”>From the Blog</div>
+      <div class=”blog-cards”>
+        <a class=”blog-card” href=”https://exponentphilanthropy.org/blog/5-steps-to-create-impactful-mission-driven-grantmaking/” target=”_blank”>
+          <div class=”blog-card-date”>Oct 9, 2025</div>
+          <div class=”blog-card-title”>5 Steps to Create Impactful, Mission-Driven Grantmaking</div>
+          <div class=”blog-card-excerpt”>From streamlining applications to aligning grantmaking with your values, this practical guide walks lean funders through five concrete steps to build a grantmaking practice that creates real, lasting impact for the communities you serve.</div>
+          <div class=”blog-card-cta”>Read full post</div>
+        </a>
+        <a class=”blog-card” href=”https://exponentphilanthropy.org/blog/catalytic-philanthropy-practices-a-case-study-of-philanthropys-role-in-policy-change/” target=”_blank”>
+          <div class=”blog-card-date”>Nov 4, 2025</div>
+          <div class=”blog-card-title”>Catalytic Philanthropy Practices: A Case Study of Philanthropy’s Role in Policy Change</div>
+          <div class=”blog-card-excerpt”>How does a small foundation move policy? Through focused grantmaking, deep relationships, and a willingness to take calculated risks. This case study illustrates how core practices like multiyear funding and trust-based approaches helped drive meaningful policy change.</div>
+          <div class=”blog-card-cta”>Read full post</div>
+        </a>
+      </div>
     </div>
   </div>
 </div>

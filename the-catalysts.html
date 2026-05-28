@@ -174,6 +174,19 @@ nav{
 .blog-card-cta{display:inline-flex;align-items:center;gap:0.4rem;margin-top:0.75rem;font-size:0.78rem;font-weight:600;color:var(--part-color);text-transform:uppercase;letter-spacing:0.1em;}
 .blog-card-cta::after{content:'→';transition:transform 0.2s;}
 .blog-card:hover .blog-card-cta::after{transform:translateX(4px);}
+/* ── SECTION LAYOUT (2026-style) ── */
+.fw-section{padding:5rem 6vw;}
+.fw-section.white{background:var(--white);}
+.fw-section.tinted{background:var(--part-light);}
+.section-eyebrow{font-size:0.72rem;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:var(--part-color);margin-bottom:0.75rem;display:flex;align-items:center;gap:0.75rem;}
+.section-eyebrow::before{content:'';display:block;width:30px;height:2px;background:var(--part-color);}
+.section-title{font-family:var(--serif);font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;line-height:1.2;color:var(--charcoal);margin-bottom:1.5rem;}
+.section-title em{font-style:italic;color:var(--part-color);}
+.section-lead{font-size:1.05rem;color:var(--slate);line-height:1.8;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;}
+.two-col-3-2{display:grid;grid-template-columns:3fr 2fr;gap:4rem;align-items:start;}
+@media(max-width:768px){.two-col,.two-col-3-2{grid-template-columns:1fr;}}
+.subsection-title{font-family:var(--serif);font-size:1.3rem;font-weight:700;color:var(--charcoal);margin:2.5rem 0 0.5rem;padding-bottom:0.5rem;border-bottom:2px solid var(--part-light);}
 .breadcrumb{
   padding:0.75rem 6vw;font-size:0.75rem;color:var(--slate);
   display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;
@@ -244,94 +257,89 @@ footer a{color:var(--green);text-decoration:none;}
   </div>
 </div>
 
-<!-- Content -->
-<div class="content">
+<!-- Section 1: Introduction -->
+<div class="fw-section white">
+  <div class="two-col-3-2">
+    <div>
+      <div class="section-eyebrow">The Petals</div>
+      <h2 class="section-title">Turning Intention <em>Into Impact</em></h2>
+      <p class="section-lead">Catalytic leaders have an amazing opportunity to use their reputation, relationships, and resources to connect, collaborate, champion the work of their grantees, and advocate for systems change. These strategies help amplify impact year after year — and they’re perfectly suited to lean funders who know their communities well.</p>
+      <div class="quote-box" style="border-color:#F7B446;background:#fef7ec;">
+        <p class="quote-text">"Nongrant strategies like the catalysts are often overlooked or dismissed, yet convenings, making connections, technical assistance, and being a champion amplify the impact of the work. These are often the "hidden gems" that can lead to bold ideas and solutions. Developing an authentic, relationship-based approach is a critical part of ensuring that you maximize your impact while also continuing to learn and grow."</p>
+        <cite class="quote-attr">— Angela Hult, President, Kuni Foundation</cite>
+      </div>
 
-  <p class="intro-text">Catalytic leaders have an amazing opportunity to use their reputation, relationships, and resources to connect, collaborate, champion the work of their grantees, and advocate for systems change. These strategies help amplify impact year after year — and they're perfectly suited to lean funders who know their communities well.</p>
+      <h3 class="subsection-title">Reflection Prompts</h3>
+      <p style="font-size:0.92rem;color:var(--slate);line-height:1.75;margin-bottom:1.25rem;">If your foundation isn’t using these catalysts to maximize your impact, discuss these questions with your key decision makers:</p>
+      <div class="reflect-list">
+          <div class="reflect-item">
+            <div class="reflect-label" style="color:#F7B446;">Connect</div>
+            <p class="reflect-text">Staff and boards of lean foundations have relationships with local leaders, experts, and organizations across the public and private sectors. This unique vantage point allows you to introduce people who haven’t met, connect ideas within or across their focus areas, and convene grantees and community members.  The 2026 FOMR found that 46% of foundations convene grantees — but only 6% convene beneficiaries.</p>
+            <ul class="reflect-questions">
+              <li>What change could occur if you convened your grantees to share learning and build networks with each other?</li>
+              <li>How might you deepen your convening practice?</li>
+            </ul>
+          </div>
+          <div class="reflect-item">
+            <div class="reflect-label" style="color:#F7B446;">Collaborate</div>
+            <p class="reflect-text">Working collaboratively in philanthropy is a powerful tool for Catalytic funders. Nearly two-thirds (64%) of foundations collaborated with other funders in the past year.</p>
+            <ul class="reflect-questions">
+              <li>Are you working with other funders, nonprofits, or government agencies to pool resources and coordinate strategy?</li>
+              <li>Are there partners you could engage more intentionally?</li>
+            </ul>
+          </div>
+          <div class="reflect-item">
+            <div class="reflect-label" style="color:#F7B446;">Champion</div>
+            <p class="reflect-text">One opportunity funders often overlook is the profound impact of actively championing the work of their grantee partners. But Catalytic funders don’t overlook this powerful opportunity. More than two-thirds (69%) of foundations connect grantees with other funding opportunities.</p>
+            <ul class="reflect-questions">
+              <li>Are you actively using your influence and networks to raise the visibility of grantees’ work?</li>
+              <li>How are you championing the organizations you fund?</li>
+            </ul>
+          </div>
+          <div class="reflect-item">
+            <div class="reflect-label" style="color:#F7B446;">Advocate</div>
+            <p class="reflect-text">Catalytic funders know there aren’t enough grant dollars to solve these problems independently. The 2026 FOMR found that 26% of foundations met with local elected officials in the past three years.</p>
+            <ul class="reflect-questions">
+              <li>Are you working to address root causes, policy issues, or both that affect the entire system of your focus area?</li>
+              <li>Where could your voice have the most impact?</li>
+            </ul>
+          </div>
+      </div>
 
-  <div class="quote-box" style="border-color:#F7B446;background:#fef7ec;">
-    <p class="quote-text">"Nongrant strategies like the catalysts are often overlooked or dismissed, yet convenings, making connections, technical assistance, and being a champion amplify the impact of the work. These are often the "hidden gems" that can lead to bold ideas and solutions. Developing an authentic, relationship-based approach is a critical part of ensuring that you maximize your impact while also continuing to learn and grow."</p>
-    <cite class="quote-attr">— Angela Hult, President, Kuni Foundation</cite>
-  </div>
+      <p class="closing-text">As you continue your catalytic journey, remember that many funders jump to these catalysts quickly without taking time to reflect on the leadership virtues foundational to Catalytic Philanthropy or to build key skills and core practices into their work. But when you ground these catalysts in the connections you’ve built with your grantees, you can make an outsized impact in your community.</p>
 
-  <h2 class="section-heading">Reflection Prompts</h2>
-  <p class="intro-para">If your foundation isn't using these catalysts to maximize your impact, discuss these questions with your key decision makers:</p>
-  <div class="reflect-list">
-    
-        <div class="reflect-item">
-          <div class="reflect-label" style="color:#F7B446;">Connect</div>
-          <p class="reflect-text">Staff and boards of lean foundations have relationships with local leaders, experts, and organizations across the public and private sectors. This unique vantage point allows you to introduce people who haven’t met, connect ideas within or across their focus areas, and convene grantees and community members.  The 2026 FOMR found that 46% of foundations convene grantees — but only 6% convene beneficiaries.</p>
-          <ul class="reflect-questions">
-            <li>What change could occur if you convened your grantees to share learning and build networks with each other?</li>
-            <li>How might you deepen your convening practice?</li>
-          </ul>
-        </div>
-        <div class="reflect-item">
-          <div class="reflect-label" style="color:#F7B446;">Collaborate</div>
-          <p class="reflect-text">Working collaboratively in philanthropy is a powerful tool for Catalytic funders. Nearly two-thirds (64%) of foundations collaborated with other funders in the past year.</p>
-          <ul class="reflect-questions">
-            <li>Are you working with other funders, nonprofits, or government agencies to pool resources and coordinate strategy?</li>
-            <li>Are there partners you could engage more intentionally?</li>
-          </ul>
-        </div>
-        <div class="reflect-item">
-          <div class="reflect-label" style="color:#F7B446;">Champion</div>
-          <p class="reflect-text">One opportunity funders often overlook is the profound impact of actively championing the work of their grantee partners. But Catalytic funders don’t overlook this powerful opportunity. More than two-thirds (69%) of foundations connect grantees with other funding opportunities.</p>
-          <ul class="reflect-questions">
-            <li>Are you actively using your influence and networks to raise the visibility of grantees' work?</li>
-            <li>How are you championing the organizations you fund?</li>
-          </ul>
-        </div>
-        <div class="reflect-item">
-          <div class="reflect-label" style="color:#F7B446;">Advocate</div>
-          <p class="reflect-text">Catalytic funders know there aren’t enough grant dollars to solve these problems independently. The 2026 FOMR found that 26% of foundations met with local elected officials in the past three years.</p>
-          <ul class="reflect-questions">
-            <li>Are you working to address root causes, policy issues, or both that affect the entire system of your focus area?</li>
-            <li>Where could your voice have the most impact?</li>
-          </ul>
-        </div>
-  </div>
+      <div class="tips-box">
+        <div class="tips-title">Begin the Conversation</div>
+        <ul><li>Ask key decision makers: Are we using all the assets at our disposal? Are we going beyond the grant check?</li><li>Identify one grantee you could champion this quarter — through an introduction, a public mention, or a connection to another funder.</li><li>Map the policy landscape of your focus area: who are the decision makers, and how could you engage them?</li></ul>
+      </div>
+      <div class="tips-box">
+        <div class="tips-title">Deepen Your Knowledge</div>
+        <ul><li><span>Read the <a href="/catalytic-philanthropy-2026#catalysts">Catalytic Philanthropy in 2026</a> report’s section on The Catalysts for full benchmark data.</span></li><li>Explore Exponent Philanthropy’s resources on advocacy, collaboration, and nongrant strategies.</li><li>Attend a program focused on amplifying impact through connection and collaboration.</li></ul>
+      </div>
+    </div>
 
-  
-
-  <p class="closing-text">As you continue your catalytic journey, remember that many funders jump to these catalysts quickly without taking time to reflect on the leadership virtues foundational to Catalytic Philanthropy or to build key skills and core practices into their work. But when you ground these catalysts in the connections you've built with your grantees, you can make an outsized impact in your community.</p>
-
-  <div class="tips-box">
-    <div class="tips-title">Begin the Conversation</div>
-    <ul><li>Ask key decision makers: Are we using all the assets at our disposal? Are we going beyond the grant check?</li><li>Identify one grantee you could champion this quarter — through an introduction, a public mention, or a connection to another funder.</li><li>Map the policy landscape of your focus area: who are the decision makers, and how could you engage them?</li></ul>
-  </div>
-
-  <div class="tips-box">
-    <div class="tips-title">Deepen Your Knowledge</div>
-    <ul><li><span>Read the <a href="/catalytic-philanthropy-2026#catalysts">Catalytic Philanthropy in 2026</a> report's section on The Catalysts for full benchmark data.</span></li><li>Explore Exponent Philanthropy's resources on advocacy, collaboration, and nongrant strategies.</li><li>Attend a program focused on amplifying impact through connection and collaboration.</li></ul>
-  </div>
-
-</div>
-
-<!-- From the Blog -->
-<div style="display:grid;grid-template-columns:3fr 2fr;gap:2rem;align-items:start;">
-  <div></div>
-  <div class="blog-section" style="margin-top:0;">
-    <div class="blog-section-label">From the Blog</div>
-    <div class="blog-cards">
-      <a class="blog-card" href="https://exponentphilanthropy.org/blog/the-catalysts-in-action-connecting-collaborating-championing-and-advocating-for-systemic-change/" target="_blank">
-        <div class="blog-card-date">Dec 2, 2025</div>
-        <div class="blog-card-title">The Catalysts in Action: Connecting, Collaborating, Championing, and Advocating</div>
-        <div class="blog-card-excerpt">Catalytic Philanthropy encourages funders to build deeper relationships and leverage all their assets — not just grant dollars — to spark lasting change. This case study shows what it looks like when all four catalysts work together for systemic impact.</div>
-        <div class="blog-card-cta">Read full post</div>
-      </a>
-      <a class="blog-card" href="https://exponentphilanthropy.org/blog/ghosting-grantees-isnt-a-strategy-conscious-uncoupling-for-funders/" target="_blank">
-        <div class="blog-card-date">Feb 12, 2026</div>
-        <div class="blog-card-title">Ghosting Grantees Isn't a Strategy: Conscious Uncoupling for Funders</div>
-        <div class="blog-card-excerpt">What does it actually mean to champion your grantees? A nonprofit perspective on how funders can end funding relationships with the same care and transparency they invest in building them.</div>
-        <div class="blog-card-cta">Read full post</div>
-      </a>
-      <a class="blog-card" href="https://exponentphilanthropy.org/blog/what-if-young-people-helped-shape-your-grantmaking/" target="_blank">
-        <div class="blog-card-date">Apr 1, 2026</div>
-        <div class="blog-card-title">What If Young People Helped Shape Your Grantmaking?</div>
-        <div class="blog-card-excerpt">Young people are engaging in philanthropy in ways that strengthen their communities and shape their own futures. For lean funders looking to deepen connections, youth philanthropy is a powerful — and often overlooked — catalyst strategy.</div>
-        <div class="blog-card-cta">Read full post</div>
-      </a>
+    <div class="blog-section" style="margin-top:0;position:sticky;top:84px;">
+      <div class="blog-section-label">From the Blog</div>
+      <div class="blog-cards">
+        <a class="blog-card" href="https://exponentphilanthropy.org/blog/the-catalysts-in-action-connecting-collaborating-championing-and-advocating-for-systemic-change/" target="_blank">
+          <div class="blog-card-date">Dec 2, 2025</div>
+          <div class="blog-card-title">The Catalysts in Action: Connecting, Collaborating, Championing, and Advocating</div>
+          <div class="blog-card-excerpt">Catalytic Philanthropy encourages funders to build deeper relationships and leverage all their assets — not just grant dollars — to spark lasting change. This case study shows what it looks like when all four catalysts work together for systemic impact.</div>
+          <div class="blog-card-cta">Read full post</div>
+        </a>
+        <a class="blog-card" href="https://exponentphilanthropy.org/blog/ghosting-grantees-isnt-a-strategy-conscious-uncoupling-for-funders/" target="_blank">
+          <div class="blog-card-date">Feb 12, 2026</div>
+          <div class="blog-card-title">Ghosting Grantees Isn’t a Strategy: Conscious Uncoupling for Funders</div>
+          <div class="blog-card-excerpt">What does it actually mean to champion your grantees? A nonprofit perspective on how funders can end funding relationships with the same care and transparency they invest in building them.</div>
+          <div class="blog-card-cta">Read full post</div>
+        </a>
+        <a class="blog-card" href="https://exponentphilanthropy.org/blog/what-if-young-people-helped-shape-your-grantmaking/" target="_blank">
+          <div class="blog-card-date">Apr 1, 2026</div>
+          <div class="blog-card-title">What If Young People Helped Shape Your Grantmaking?</div>
+          <div class="blog-card-excerpt">Young people are engaging in philanthropy in ways that strengthen their communities and shape their own futures. For lean funders looking to deepen connections, youth philanthropy is a powerful — and often overlooked — catalyst strategy.</div>
+          <div class="blog-card-cta">Read full post</div>
+        </a>
+      </div>
     </div>
   </div>
 </div>

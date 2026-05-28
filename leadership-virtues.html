@@ -172,6 +172,19 @@ nav{
 .blog-card-cta{display:inline-flex;align-items:center;gap:0.4rem;margin-top:0.75rem;font-size:0.78rem;font-weight:600;color:var(--part-color);text-transform:uppercase;letter-spacing:0.1em;}
 .blog-card-cta::after{content:'→';transition:transform 0.2s;}
 .blog-card:hover .blog-card-cta::after{transform:translateX(4px);}
+/* ── SECTION LAYOUT (2026-style) ── */
+.fw-section{padding:5rem 6vw;}
+.fw-section.white{background:var(--white);}
+.fw-section.tinted{background:var(--part-light);}
+.section-eyebrow{font-size:0.72rem;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:var(--part-color);margin-bottom:0.75rem;display:flex;align-items:center;gap:0.75rem;}
+.section-eyebrow::before{content:'';display:block;width:30px;height:2px;background:var(--part-color);}
+.section-title{font-family:var(--serif);font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;line-height:1.2;color:var(--charcoal);margin-bottom:1.5rem;}
+.section-title em{font-style:italic;color:var(--part-color);}
+.section-lead{font-size:1.05rem;color:var(--slate);line-height:1.8;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;}
+.two-col-3-2{display:grid;grid-template-columns:3fr 2fr;gap:4rem;align-items:start;}
+@media(max-width:768px){.two-col,.two-col-3-2{grid-template-columns:1fr;}}
+.subsection-title{font-family:var(--serif);font-size:1.3rem;font-weight:700;color:var(--charcoal);margin:2.5rem 0 0.5rem;padding-bottom:0.5rem;border-bottom:2px solid var(--part-light);}
 .breadcrumb{
   padding:0.75rem 6vw;font-size:0.75rem;color:var(--slate);
   display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;
@@ -242,89 +255,84 @@ footer a{color:var(--green);text-decoration:none;}
   </div>
 </div>
 
-<!-- Content -->
-<div class="content">
+<!-- Section 1: Introduction -->
+<div class="fw-section white">
+  <div class="two-col-3-2">
+    <div>
+      <div class="section-eyebrow">The Roots</div>
+      <h2 class="section-title">Leading with <em>Humility, Passion, Curiosity &amp; Patience</em></h2>
+      <p class="section-lead">Embracing these Catalytic Virtues of humility, passion, curiosity, and patience propels funders to move from grantmakers to changemakers. These virtues enable catalytic funders to become dynamic agents of progress, break down power imbalances, weave networks, break through barriers, and invite new voices to the decision table.</p>
+      <div class="quote-box" style="border-color:#4882D0;background:#edf4fd;">
+        <p class="quote-text">"These are not just virtues but practices — they remove both the pressure and the power dynamic of a funder showing up as the "expert" who is prescribing a specific intervention or outcome. These practices keep me rooted in a learning mindset, keep the lines of communication open with grantee partners, and ensure that I never just sit back and coast on the philanthropic practices that are easy."</p>
+        <cite class="quote-attr">— Jennie Riley, Executive Director, Rx Foundation</cite>
+      </div>
 
-  <p class="intro-text">Embracing these Catalytic Virtues of humility, passion, curiosity, and patience propels funders to move from grantmakers to changemakers. These virtues enable catalytic funders to become dynamic agents of progress, break down power imbalances, weave networks, break through barriers, and invite new voices to the decision table.</p>
+      <h3 class="subsection-title">Reflection Prompts</h3>
+      <p style="font-size:0.92rem;color:var(--slate);line-height:1.75;margin-bottom:1.25rem;">We encourage you to reflect on how the catalytic leadership virtues show up in your own work:</p>
+      <div class="reflect-list">
+          <div class="reflect-item">
+            <div class="reflect-label" style="color:#4882D0;">Humility</div>
+             <p class="reflect-text">Humility is the bedrock of Catalytic Leadership. Recognizing one's limitations and acknowledging the expertise of others lays the foundation for successful philanthropy.  Ask yourself:</p>
+            <ul class="reflect-questions">
+              <li>When have you noticed yourself wanting to offer advice but stopped yourself — and instead asked a question?</li>
+              <li>When have you prioritized the knowledge of others or those close to the issue?</li>
+            </ul>
+          </div>
+          <div class="reflect-item">
+            <div class="reflect-label" style="color:#4882D0;">Passion</div>
+            <p class="reflect-text">Leaders have the belief or conviction that we have to be better and that things need to be better. Leadership is taking ownership of problems, feeling, and taking responsibility. Ask yourself:</p>
+            <ul class="reflect-questions">
+              <li>Are you driven by a passion for a particular issue, problem, or opportunity?</li>
+              <li>How does that passion align with the foundation's mission?</li>
+              <li>How does that passion impact your work?</li>
+            </ul>
+          </div>
+          <div class="reflect-item">
+            <div class="reflect-label" style="color:#4882D0;">Curiosity</div>
+           <p class="reflect-text">Leaders ask questions, take in lots of input and information, and create space for ideas and creativity. They are driven to engage people and invite participation. Curiosity can lead to learning, insight, and innovation when you take the initiative and be intentional about learning from people. Ask yourself:</p>
+            <ul class="reflect-questions">
+              <li>When have you been curious about an issue in your work that led you down a path you hadn't anticipated?</li>
+              <li>Where, how, and from whom do you seek information and ideas?</li>
+            </ul>
+          </div>
+          <div class="reflect-item">
+            <div class="reflect-label" style="color:#4882D0;">Patience</div>
+            <p class="reflect-text">In the fast-paced world of philanthropy, patience is a virtue that cannot be overstated. Catalytic Leaders recognize that true, lasting change takes time. The problems funders are working to address have been issues for decades, if not centuries.Ask yourself:</p>
+            <ul class="reflect-questions">
+              <li>What would that journey look like at your foundation if you were to follow a focused path over many years?</li>
+              <li>What are the barriers at your foundation to committing to one issue or a desired outcome for multiple years?</li>
+            </ul>
+          </div>
+      </div>
 
-  <div class="quote-box" style="border-color:#4882D0;background:#edf4fd;">
-    <p class="quote-text">"These are not just virtues but practices — they remove both the pressure and the power dynamic of a funder showing up as the "expert" who is prescribing a specific intervention or outcome. These practices keep me rooted in a learning mindset, keep the lines of communication open with grantee partners, and ensure that I never just sit back and coast on the philanthropic practices that are easy."</p>
-    <cite class="quote-attr">— Jennie Riley, Executive Director, Rx Foundation</cite>
-  </div>
-
-  <h2 class="section-heading">Reflection Prompts</h2>
-  <p class="intro-para">We encourage you to reflect on how the catalytic leadership virtues show up in your own work:</p>
-  <div class="reflect-list">
-    
-        <div class="reflect-item">
-          <div class="reflect-label" style="color:#4882D0;">Humility</div>
-           <p class="reflect-text">Humility is the bedrock of Catalytic Leadership. Recognizing one's limitations and acknowledging the expertise of others lays the foundation for successful philanthropy.  Ask yourself:</p>
-          <ul class="reflect-questions">
-            <li>When have you noticed yourself wanting to offer advice but stopped yourself — and instead asked a question?</li>
-            <li>When have you prioritized the knowledge of others or those close to the issue?</li>
-          </ul>
-        </div>
-        <div class="reflect-item">
-          <div class="reflect-label" style="color:#4882D0;">Passion</div>
-          <p class="reflect-text">Leaders have the belief or conviction that we have to be better and that things need to be better. Leadership is taking ownership of problems, feeling, and taking responsibility. Ask yourself:</p>
-          <ul class="reflect-questions">
-            <li>Are you driven by a passion for a particular issue, problem, or opportunity?</li>
-            <li>How does that passion align with the foundation's mission?</li>
-            <li>How does that passion impact your work?</li>
-          </ul>
-        </div>
-        <div class="reflect-item">
-          <div class="reflect-label" style="color:#4882D0;">Curiosity</div>
-         <p class="reflect-text">Leaders ask questions, take in lots of input and information, and create space for ideas and creativity. They are driven to engage people and invite participation. Curiosity can lead to learning, insight, and innovation when you take the initiative and be intentional about learning from people. Ask yourself:</p>
-          <ul class="reflect-questions">
-            <li>When have you been curious about an issue in your work that led you down a path you hadn't anticipated?</li>
-            <li>Where, how, and from whom do you seek information and ideas?</li>
-          </ul>
-        </div>
-        <div class="reflect-item">
-          <div class="reflect-label" style="color:#4882D0;">Patience</div>
-          <p class="reflect-text">In the fast-paced world of philanthropy, patience is a virtue that cannot be overstated. Catalytic Leaders recognize that true, lasting change takes time. The problems funders are working to address have been issues for decades, if not centuries.Ask yourself:</p>
-          <ul class="reflect-questions">
-            <li>What would that journey look like at your foundation if you were to follow a focused path over many years?</li>
-            <li>What are the barriers at your foundation to committing to one issue or a desired outcome for multiple years?</li>
-          </ul>
-        </div>
-  </div>
-
-  
       <div class="quote-box" style="border-color:#4882D0;background:#edf4fd;">
         <p class="quote-text">"It's one thing to embrace the virtues and challenges of being humble, asking curious questions, and being patient. But walking the walk is another thing completely. I have to resist wanting to be the "smartest person in the room" and profoundly feel the pressure — imposed by myself, mostly, but reinforced by the institution of philanthropy — to somehow discern what a "good investment" is. In 12 years in this business, I have learned to trust my instincts about people and what is important to them."</p>
         <cite class="quote-attr">— Henry Rael, McCune Charitable Foundation</cite>
       </div>
+      <p class="closing-text">As you continue your catalytic journey, embrace the leadership virtues of humility, passion, curiosity, and patience. They will guide you toward a more holistic and effective approach to tackling your community's most pressing challenges.</p>
 
-  <p class="closing-text">As you continue your catalytic journey, embrace the leadership virtues of humility, passion, curiosity, and patience. They will guide you toward a more holistic and effective approach to tackling your community's most pressing challenges.</p>
+      <div class="tips-box">
+        <div class="tips-title">Begin the Conversation</div>
+        <ul><li>Ask key decision makers: When have we truly listened before deciding? How might our own assumptions be limiting our impact?</li>
+          <li><span>Use the discussion guide <a href="https://exponentphilanthropy.org/publication/getting-to-impact-discussion-guide-1-why-every-foundation-can-and-should-have-impact/" target="_blank"><em>Why Every Foundation Can and Should Have Impact</em></a> to engage key decision makers.</span></li>
+          <li>Invite a grantee to your next board meeting — not to present, but to have a conversation.</li></ul>
+      </div>
+      <div class="tips-box">
+        <div class="tips-title">Deepen Your Knowledge</div>
+        <ul><li><span>Read the <a href="/catalytic-philanthropy-2026#virtues">Catalytic Philanthropy in 2026</a> report's section on Leadership Virtues for full benchmark data.</span></li><li>Attend an Exponent Philanthropy program focused on catalytic leadership.</li><li>Connect with peer funders who are further along their catalytic journey.</li></ul>
+      </div>
+    </div>
 
-  <div class="tips-box">
-    <div class="tips-title">Begin the Conversation</div>
-    <ul><li>Ask key decision makers: When have we truly listened before deciding? How might our own assumptions be limiting our impact?</li>
-      <li><span>Use the discussion guide <a href="https://exponentphilanthropy.org/publication/getting-to-impact-discussion-guide-1-why-every-foundation-can-and-should-have-impact/" target="_blank"><em>Why Every Foundation Can and Should Have Impact</em></a> to engage key decision makers.<span></li>
-      <li>Invite a grantee to your next board meeting — not to present, but to have a conversation.</li></ul>
-  </div>
-
-  <div class="tips-box">
-    <div class="tips-title">Deepen Your Knowledge</div>
-    <ul><li><span>Read the <a href="/catalytic-philanthropy-2026#virtues">Catalytic Philanthropy in 2026</a> report's section on Leadership Virtues for full benchmark data.</span></li><li>Attend an Exponent Philanthropy program focused on catalytic leadership.</li><li>Connect with peer funders who are further along their catalytic journey.</li></ul>
-  </div>
-
-</div>
-
-<!-- From the Blog -->
-<div style="display:grid;grid-template-columns:3fr 2fr;gap:2rem;align-items:start;">
-  <div></div>
-  <div class="blog-section" style="margin-top:0;">
-    <div class="blog-section-label">From the Blog</div>
-    <div class="blog-cards">
-      <a class="blog-card" href="https://exponentphilanthropy.org/blog/listening-as-leadership-how-one-question-changed-our-role-as-funders/" target="_blank">
-        <div class="blog-card-date">Apr 21, 2026</div>
-        <div class="blog-card-title">Listening as Leadership: How One Question Changed Our Role as Funders</div>
-        <div class="blog-card-excerpt">What happens when a foundation stops talking and starts listening? One foundation shares how asking a single question — "What do you need?" — shifted their relationships, their grantmaking, and their sense of purpose as funders.</div>
-        <div class="blog-card-cta">Read full post</div>
-      </a>
+    <div class="blog-section" style="margin-top:0;position:sticky;top:84px;">
+      <div class="blog-section-label">From the Blog</div>
+      <div class="blog-cards">
+        <a class="blog-card" href="https://exponentphilanthropy.org/blog/listening-as-leadership-how-one-question-changed-our-role-as-funders/" target="_blank">
+          <div class="blog-card-date">Apr 21, 2026</div>
+          <div class="blog-card-title">Listening as Leadership: How One Question Changed Our Role as Funders</div>
+          <div class="blog-card-excerpt">What happens when a foundation stops talking and starts listening? One foundation shares how asking a single question — "What do you need?" — shifted their relationships, their grantmaking, and their sense of purpose as funders.</div>
+          <div class="blog-card-cta">Read full post</div>
+        </a>
+      </div>
     </div>
   </div>
 </div>

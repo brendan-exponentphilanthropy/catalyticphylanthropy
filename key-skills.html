@@ -172,6 +172,19 @@ nav{
 .blog-card-cta{display:inline-flex;align-items:center;gap:0.4rem;margin-top:0.75rem;font-size:0.78rem;font-weight:600;color:var(--part-color);text-transform:uppercase;letter-spacing:0.1em;}
 .blog-card-cta::after{content:'→';transition:transform 0.2s;}
 .blog-card:hover .blog-card-cta::after{transform:translateX(4px);}
+/* ── SECTION LAYOUT (2026-style) ── */
+.fw-section{padding:5rem 6vw;}
+.fw-section.white{background:var(--white);}
+.fw-section.tinted{background:var(--part-light);}
+.section-eyebrow{font-size:0.72rem;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:var(--part-color);margin-bottom:0.75rem;display:flex;align-items:center;gap:0.75rem;}
+.section-eyebrow::before{content:'';display:block;width:30px;height:2px;background:var(--part-color);}
+.section-title{font-family:var(--serif);font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:700;line-height:1.2;color:var(--charcoal);margin-bottom:1.5rem;}
+.section-title em{font-style:italic;color:var(--part-color);}
+.section-lead{font-size:1.05rem;color:var(--slate);line-height:1.8;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;}
+.two-col-3-2{display:grid;grid-template-columns:3fr 2fr;gap:4rem;align-items:start;}
+@media(max-width:768px){.two-col,.two-col-3-2{grid-template-columns:1fr;}}
+.subsection-title{font-family:var(--serif);font-size:1.3rem;font-weight:700;color:var(--charcoal);margin:2.5rem 0 0.5rem;padding-bottom:0.5rem;border-bottom:2px solid var(--part-light);}
 .breadcrumb{
   padding:0.75rem 6vw;font-size:0.75rem;color:var(--slate);
   display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;
@@ -242,81 +255,76 @@ footer a{color:var(--green);text-decoration:none;}
   </div>
 </div>
 
-<!-- Content -->
-<div class="content">
+<!-- Section 1: Introduction -->
+<div class="fw-section white">
+  <div class="two-col-3-2">
+    <div>
+      <div class="section-eyebrow">The Stem</div>
+      <h2 class="section-title">Building Deep <em>Community Skills</em></h2>
+      <p class="section-lead">Developing your catalytic leadership skills is an iterative process. But taking the time to build these skills can be transformative for both your foundation and its grantee partners.</p>
+      <div class="quote-box" style="border-color:#74C830;background:#f0fce6;">
+        <p class="quote-text">"The catalytic leadership skills allow funders to build a dimensioned, nuanced understanding of the work. In our case, it has allowed us to develop a mature understanding of the changing landscape in which we fund and develop relationships in a way that makes the effort one that is mutually fulfilling between funders and grantees rather than a transactional approach."</p>
+        <cite class="quote-attr">— John Richardson, Blackstone Ranch Institute</cite>
+      </div>
 
-  <p class="intro-text">Developing your catalytic leadership skills is an iterative process. But taking the time to build these skills can be transformative for both your foundation and its grantee partners.</p>
+      <h3 class="subsection-title">Reflection Prompts</h3>
+      <p style="font-size:0.92rem;color:var(--slate);line-height:1.75;margin-bottom:1.25rem;">Take time to reflect on these prompts and develop these leadership skills as you work to build and refine them:</p>
+      <div class="reflect-list">
+          <div class="reflect-item">
+            <div class="reflect-label" style="color:#74C830;">Listen Deeply</div>
+            <p class="reflect-text">When we listen deeply and humbly to those we serve, we can learn about their true needs and how we can partner most effectively to create meaningful change. Listening deeply takes curiosity, humility, and being fully present.Ask yourself:</p>
+            <ul class="reflect-questions">
+              <li>When and in what capacity have you engaged in deep listening?</li>
+              <li>When you engage in deep listening, what was it like? What did you learn?</li>
+            </ul>
+          </div>
+          <div class="reflect-item">
+            <div class="reflect-label" style="color:#74C830;">Build Strong Relationships</div>
+            <p class="reflect-text">Relationships are at the core of social change. Lean funders are perfectly positioned to develop these relationships and provide significant support to their nonprofit partners. Keep in mind that relationships take continual effort. Ask yourself:</p>
+            <ul class="reflect-questions">
+              <li>How can I show up to support grantees financially and with nongrant strategies?</li>
+              <li>Are there relationships in which I need to invest more time and energy?</li>
+            </ul>
+          </div>
+          <div class="reflect-item">
+            <div class="reflect-label" style="color:#74C830;">Scan the Landscape</div>
+            <p class="reflect-text">Deep listening and strong relationships put catalytic leaders in a prime position to scan the landscape. This can help you identify gaps in services, leverage points for initiating change, and find creative solutions to complex problems. But identifying these opportunities won’t happen without intentional action. Ask yourself:</p>
+            <ul class="reflect-questions">
+              <li>When was the last time you formally scanned the landscape of your focus area?</li>
+              <li>What opportunities could you identify if you applied a beginner’s mindset to your scanning?</li>
 
-  <div class="quote-box" style="border-color:#74C830;background:#f0fce6;">
-    <p class="quote-text">"The catalytic leadership skills allow funders to build a dimensioned, nuanced understanding of the work. In our case, it has allowed us to develop a mature understanding of the changing landscape in which we fund and develop relationships in a way that makes the effort one that is mutually fulfilling between funders and grantees rather than a transactional approach."</p>
-    <cite class="quote-attr">— John Richardson, Blackstone Ranch Institute</cite>
-  </div>
+            </ul>
+          </div>
+      </div>
 
-  <h2 class="section-heading">Reflection Prompts</h2>
-  <p class="intro-para">Take time to reflect on these prompts and develop these leadership skills as you work to build and refine them:</p>
-  <div class="reflect-list">
-    
-        <div class="reflect-item">
-          <div class="reflect-label" style="color:#74C830;">Listen Deeply</div>
-          <p class="reflect-text">When we listen deeply and humbly to those we serve, we can learn about their true needs and how we can partner most effectively to create meaningful change. Listening deeply takes curiosity, humility, and being fully present.Ask yourself:</p>
-          <ul class="reflect-questions">
-            <li>When and in what capacity have you engaged in deep listening?</li>
-            <li>When you engage in deep listening, what was it like? What did you learn?</li>
-          </ul>
-        </div>
-        <div class="reflect-item">
-          <div class="reflect-label" style="color:#74C830;">Build Strong Relationships</div>
-          <p class="reflect-text">Relationships are at the core of social change. Lean funders are perfectly positioned to develop these relationships and provide significant support to their nonprofit partners. Keep in mind that relationships take continual effort. Ask yourself:</p>
-          <ul class="reflect-questions">
-            <li>How can I show up to support grantees financially and with nongrant strategies?</li>
-            <li>Are there relationships in which I need to invest more time and energy?</li>
-          </ul>
-        </div>
-        <div class="reflect-item">
-          <div class="reflect-label" style="color:#74C830;">Scan the Landscape</div>
-          <p class="reflect-text">Deep listening and strong relationships put catalytic leaders in a prime position to scan the landscape. This can help you identify gaps in services, leverage points for initiating change, and find creative solutions to complex problems. But identifying these opportunities won’t happen without intentional action. Ask yourself:</p>
-          <ul class="reflect-questions">
-            <li>When was the last time you formally scanned the landscape of your focus area?</li>
-            <li>What opportunities could you identify if you applied a beginner’s mindset to your scanning?</li>
+      <p class="closing-text">As you progress on your catalytic journey, these key skills will continue to pay dividends if you invest the time and effort to refine them. Like any skill, they will atrophy if left by the wayside — or they can continue to grow with practice and effort.</p>
 
-          </ul>
-        </div>
-  </div>
+      <div class="tips-box">
+        <div class="tips-title">Begin the Conversation</div>
+        <ul><li>Ask key decision makers: Who in our community do we listen to most? Whose voices are missing from our decisions?</li><li>Schedule a listening session with three to five grantees — with no agenda other than to ask, "What do you need?"</li><li>Map your current relationships: who do you know well, and where are the gaps?</li></ul>
+      </div>
+      <div class="tips-box">
+        <div class="tips-title">Deepen Your Knowledge</div>
+        <ul><li><span>The 2026 FOMR found that 76% of foundations maintain authentic community relationships — read the full Key Skills section in <a href="/catalytic-philanthropy-2026#skills">Catalytic Philanthropy in 2026</a> for benchmarks and context.</span></li><li>Attend an Exponent Philanthropy program focused on relationship-building and community engagement.</li><li>Use the Member Directory to connect with funders who have invested deeply in landscape scanning.</li></ul>
+      </div>
+    </div>
 
-  
-
-  <p class="closing-text">As you progress on your catalytic journey, these key skills will continue to pay dividends if you invest the time and effort to refine them. Like any skill, they will atrophy if left by the wayside — or they can continue to grow with practice and effort.</p>
-
-  <div class="tips-box">
-    <div class="tips-title">Begin the Conversation</div>
-    <ul><li>Ask key decision makers: Who in our community do we listen to most? Whose voices are missing from our decisions?</li><li>Schedule a listening session with three to five grantees — with no agenda other than to ask, "What do you need?"</li><li>Map your current relationships: who do you know well, and where are the gaps?</li></ul>
-  </div>
-
-  <div class="tips-box">
-    <div class="tips-title">Deepen Your Knowledge</div>
-    <ul><li><span>The 2026 FOMR found that 76% of foundations maintain authentic community relationships — read the full Key Skills section in <a href="/catalytic-philanthropy-2026#skills">Catalytic Philanthropy in 2026</a> for benchmarks and context.</span></li><li>Attend an Exponent Philanthropy program focused on relationship-building and community engagement.</li><li>Use the Member Directory to connect with funders who have invested deeply in landscape scanning.</li></ul>
-  </div>
-
-</div>
-
-<!-- From the Blog -->
-<div style="display:grid;grid-template-columns:3fr 2fr;gap:2rem;align-items:start;">
-  <div></div>
-  <div class="blog-section" style="margin-top:0;">
-    <div class="blog-section-label">From the Blog</div>
-    <div class="blog-cards">
-      <a class="blog-card" href="https://exponentphilanthropy.org/blog/catalytic-philanthropy-skills-a-case-study-of-relationship-driven-change/" target="_blank">
-        <div class="blog-card-date">Oct 3, 2025</div>
-        <div class="blog-card-title">Catalytic Philanthropy Skills: A Case Study of Relationship-Driven Change</div>
-        <div class="blog-card-excerpt">Strong relationships are at the heart of catalytic grantmaking. This case study explores how one lean funder leveraged deep community knowledge and authentic partnerships to generate far greater impact than their grant dollars alone could achieve.</div>
-        <div class="blog-card-cta">Read full post</div>
-      </a>
-      <a class="blog-card" href="https://exponentphilanthropy.org/blog/reflections-on-participatory-grantmaking-from-a-retiring-executive-director/" target="_blank">
-        <div class="blog-card-date">Oct 21, 2025</div>
-        <div class="blog-card-title">Reflections on Participatory Grantmaking from a Retiring Executive Director</div>
-        <div class="blog-card-excerpt">After decades of philanthropic leadership, one executive director reflects on the shift to participatory grantmaking — sharing what it takes to truly center community voices in funding decisions and what she wishes she'd done sooner.</div>
-        <div class="blog-card-cta">Read full post</div>
-      </a>
+    <div class="blog-section" style="margin-top:0;position:sticky;top:84px;">
+      <div class="blog-section-label">From the Blog</div>
+      <div class="blog-cards">
+        <a class="blog-card" href="https://exponentphilanthropy.org/blog/catalytic-philanthropy-skills-a-case-study-of-relationship-driven-change/" target="_blank">
+          <div class="blog-card-date">Oct 3, 2025</div>
+          <div class="blog-card-title">Catalytic Philanthropy Skills: A Case Study of Relationship-Driven Change</div>
+          <div class="blog-card-excerpt">Strong relationships are at the heart of catalytic grantmaking. This case study explores how one lean funder leveraged deep community knowledge and authentic partnerships to generate far greater impact than their grant dollars alone could achieve.</div>
+          <div class="blog-card-cta">Read full post</div>
+        </a>
+        <a class="blog-card" href="https://exponentphilanthropy.org/blog/reflections-on-participatory-grantmaking-from-a-retiring-executive-director/" target="_blank">
+          <div class="blog-card-date">Oct 21, 2025</div>
+          <div class="blog-card-title">Reflections on Participatory Grantmaking from a Retiring Executive Director</div>
+          <div class="blog-card-excerpt">After decades of philanthropic leadership, one executive director reflects on the shift to participatory grantmaking — sharing what it takes to truly center community voices in funding decisions and what she wishes she’d done sooner.</div>
+          <div class="blog-card-cta">Read full post</div>
+        </a>
+      </div>
     </div>
   </div>
 </div>
