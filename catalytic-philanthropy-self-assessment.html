@@ -1286,10 +1286,17 @@ function showGate() {
       <h2 class="gate-title">Enter your details to see your results</h2>
       <p class="gate-desc">Exponent Philanthropy uses this information to understand who is engaging with Catalytic Philanthropy and to improve our resources for lean funders.</p>
       <div class="gate-form" id="gateForm">
-        <div class="gate-field">
-          <label class="gate-label" for="gateName">Name<span>*</span></label>
-          <input class="gate-input" id="gateName" type="text" placeholder="Your full name" autocomplete="name" />
-          <div class="gate-error-msg" id="gateNameErr">Please enter your name.</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;">
+          <div class="gate-field">
+            <label class="gate-label" for="gateFirstName">First Name<span>*</span></label>
+            <input class="gate-input" id="gateFirstName" type="text" placeholder="First name" autocomplete="given-name" />
+            <div class="gate-error-msg" id="gateFirstNameErr">Please enter your first name.</div>
+          </div>
+          <div class="gate-field">
+            <label class="gate-label" for="gateLastName">Last Name<span>*</span></label>
+            <input class="gate-input" id="gateLastName" type="text" placeholder="Last name" autocomplete="family-name" />
+            <div class="gate-error-msg" id="gateLastNameErr">Please enter your last name.</div>
+          </div>
         </div>
         <div class="gate-field">
           <label class="gate-label" for="gateEmail">Email<span>*</span></label>
@@ -1305,25 +1312,32 @@ function showGate() {
           <label class="gate-label" for="gateType">Foundation Type <span class="gate-optional">(optional)</span></label>
           <select class="gate-select" id="gateType">
             <option value="">Select foundation type…</option>
-            <option>Family Foundation</option>
-            <option>Independent Foundation</option>
-            <option>Corporate Foundation</option>
-            <option>Community Foundation</option>
-            <option>Other</option>
+            <option value="tfa_5">Private Foundation</option>
+            <option value="tfa_6">Operating Foundation</option>
+            <option value="tfa_7">Community Foundation</option>
+            <option value="tfa_18">Donor Advised Fund</option>
+            <option value="tfa_19">Public Charity</option>
+            <option value="tfa_20">Giving Circle</option>
           </select>
         </div>
         <div class="gate-field">
           <label class="gate-label" for="gateAssets">Asset Size <span class="gate-optional">(optional)</span></label>
           <select class="gate-select" id="gateAssets">
             <option value="">Select asset size…</option>
-            <option>Under $1M</option>
-            <option>$1M–$4.9M</option>
-            <option>$5M–$9.9M</option>
-            <option>$10M–$24.9M</option>
-            <option>$25M–$49.9M</option>
-            <option>$50M–$99.9M</option>
-            <option>$100M–$199.9M</option>
-            <option>$200M+</option>
+            <option value="tfa_594">Less than $5M</option>
+            <option value="tfa_595">$5M–$9.9M</option>
+            <option value="tfa_596">$10M–$14.9M</option>
+            <option value="tfa_597">$15M–$19.9M</option>
+            <option value="tfa_598">$20M–$29.9M</option>
+            <option value="tfa_599">$30M–$49.9M</option>
+            <option value="tfa_600">$50M–$74.9M</option>
+            <option value="tfa_601">$75M–$99.9M</option>
+            <option value="tfa_602">$100M–$124.9M</option>
+            <option value="tfa_603">$125M–$149.9M</option>
+            <option value="tfa_604">$150M–$199.9M</option>
+            <option value="tfa_605">$200M–$299.9M</option>
+            <option value="tfa_606">$300M–$499.9M</option>
+            <option value="tfa_607">$500M+</option>
           </select>
         </div>
         <button class="gate-submit" id="gateSubmit" onclick="submitGate()">View My Results →</button>
@@ -1336,20 +1350,23 @@ function showGate() {
 function submitGate() {
   // Validate required fields
   let valid = true;
-  const name = document.getElementById('gateName').value.trim();
-  const email = document.getElementById('gateEmail').value.trim();
+  const firstName = document.getElementById('gateFirstName').value.trim();
+  const lastName  = document.getElementById('gateLastName').value.trim();
+  const email     = document.getElementById('gateEmail').value.trim();
   const foundation = document.getElementById('gateFoundation').value.trim();
   const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-  [['gateName', name, 'gateNameErr'],
-   ['gateEmail', email, 'gateEmailErr'],
+  [['gateFirstName', firstName, 'gateFirstNameErr'],
+   ['gateLastName',  lastName,  'gateLastNameErr'],
+   ['gateEmail',     email,     'gateEmailErr'],
    ['gateFoundation', foundation, 'gateFoundationErr']
-  ].forEach(([fieldId, val, errId]) => {
-    const field = document.getElementById(fieldId);
-    const err = document.getElementById(errId);
-    const isEmailField = fieldId === 'gateEmail';
-    const isEmpty = !val;
-    const isInvalidEmail = isEmailField && val && !emailRe.test(val);
+  ].forEach(function(item) {
+    var fieldId = item[0], val = item[1], errId = item[2];
+    var field = document.getElementById(fieldId);
+    var err   = document.getElementById(errId);
+    var isEmailField   = fieldId === 'gateEmail';
+    var isEmpty        = !val;
+    var isInvalidEmail = isEmailField && val && !emailRe.test(val);
     if (isEmpty || isInvalidEmail) {
       field.classList.add('error');
       err.style.display = 'block';
@@ -1363,39 +1380,48 @@ function submitGate() {
   if (!valid) return;
 
   userData = {
-    name,
-    email,
-    foundation,
+    name:          firstName + ' ' + lastName,
+    firstName:     firstName,
+    lastName:      lastName,
+    email:         email,
+    foundation:    foundation,
     foundationType: document.getElementById('gateType').value,
-    assetSize: document.getElementById('gateAssets').value,
+    assetSize:      document.getElementById('gateAssets').value,
   };
 
-  const btn = document.getElementById('gateSubmit');
-  btn.disabled = true;
+  var btn = document.getElementById('gateSubmit');
+  btn.disabled    = true;
   btn.textContent = 'Saving…';
 
-  // Submit to Google Sheet
-  const scores = PARTS.map(p => getPartScore(p.num));
-  // Build params explicitly to avoid spread operator issues
-  const total = scores.reduce((a,b) => a+b, 0);
-  const params = [
-    'name='         + encodeURIComponent(userData.name),
-    'email='        + encodeURIComponent(userData.email),
-    'foundation='   + encodeURIComponent(userData.foundation),
-    'foundationType=' + encodeURIComponent(userData.foundationType || ''),
-    'assetSize='    + encodeURIComponent(userData.assetSize || ''),
-    'part1='        + encodeURIComponent(scores[0]),
-    'part2='        + encodeURIComponent(scores[1]),
-    'part3='        + encodeURIComponent(scores[2]),
-    'part4='        + encodeURIComponent(scores[3]),
-    'total='        + encodeURIComponent(total),
-    'isTest='       + encodeURIComponent(IS_TEST)
+  // Calculate scores
+  var scores = PARTS.map(function(p) { return getPartScore(p.num); });
+  var total  = scores.reduce(function(a,b) { return a+b; }, 0);
+
+  // ── Submit to FormAssembly (form #11) ────────────────────────────────────
+  var faParams = [
+    'tfa_1='   + encodeURIComponent(firstName),
+    'tfa_17='  + encodeURIComponent(lastName),
+    'tfa_2='   + encodeURIComponent(email),
+    'tfa_614=' + encodeURIComponent(foundation),
+    'tfa_4='   + encodeURIComponent(userData.foundationType || ''),
+    'tfa_593=' + encodeURIComponent(userData.assetSize || ''),
+    // Pre-filled hidden fields
+    'tfa_608=' + encodeURIComponent('Catalytic Philanthropy Self-Assessment'),
+    'tfa_612=' + encodeURIComponent('012VE000007DbgrYAC'),
+    // Required system fields
+    'tfa_dbFormId='      + '11',
+    'tfa_dbVersionId='   + '36',
+    'tfa_dbResponseId='  + '',
+    'tfa_dbWorkflowSessionUuid=' + '',
+    'tfa_switchedoff='   + '',
+    'tfa_dbTimeStarted=' + Math.floor(Date.now() / 1000)
   ].join('&');
 
-  fetch(APPS_SCRIPT_URL, {
+  fetch('https://exponentphilanthropy.tfaforms.net/api_v2/workflow/processor', {
     method: 'POST',
     mode: 'no-cors',
-    body: params
+    headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+    body: faParams
   }).catch(function() {}).finally(function() {
     document.getElementById('gateOverlay').remove();
     showResults();
