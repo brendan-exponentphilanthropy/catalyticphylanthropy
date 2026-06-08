@@ -1397,45 +1397,25 @@ function submitGate() {
   var scores = PARTS.map(function(p) { return getPartScore(p.num); });
   var total  = scores.reduce(function(a,b) { return a+b; }, 0);
 
-  // ── Submit to FormAssembly (form #11) via proxy for fresh CSRF tokens ───
-  fetch('/fa-proxy.php')
-    .then(function(r) { return r.json(); })
-    .then(function(tokens) {
-      var faParams = [
-        'tfa_1='   + encodeURIComponent(firstName),
-        'tfa_17='  + encodeURIComponent(lastName),
-        'tfa_2='   + encodeURIComponent(email),
-        'tfa_614=' + encodeURIComponent(foundation),
-        'tfa_4='   + encodeURIComponent(userData.foundationType || ''),
-        'tfa_593=' + encodeURIComponent(userData.assetSize || ''),
-        // Score fields
-        'tfa_12='  + encodeURIComponent(scores[0]),
-        'tfa_13='  + encodeURIComponent(scores[1]),
-        'tfa_15='  + encodeURIComponent(scores[2]),
-        'tfa_16='  + encodeURIComponent(scores[3]),
-        // Pre-filled hidden fields
-        'tfa_608=' + encodeURIComponent('Catalytic Philanthropy Self-Assessment'),
-        'tfa_612=' + encodeURIComponent('012VE000007DbgrYAC'),
-        'tfa_618=' + encodeURIComponent('Catalytic Philanthropy Assessment'),
-        // Fresh CSRF tokens from proxy
-        'tfa_dbControl='             + encodeURIComponent(tokens.tfa_dbControl    || ''),
-        'tfa_dbCounters='            + encodeURIComponent(tokens.tfa_dbCounters   || ''),
-        'tfa_dbFormId='              + '11',
-        'tfa_dbVersionId='           + encodeURIComponent(tokens.tfa_dbVersionId  || '36'),
-        'tfa_dbTimeStarted='         + encodeURIComponent(tokens.tfa_dbTimeStarted || Math.floor(Date.now()/1000)),
-        'tfa_dbElapsedJsTime='       + '5',
-        'tfa_dbResponseId='          + '',
-        'tfa_dbWorkflowSessionUuid=' + '',
-        'tfa_switchedoff='           + ''
-      ].join('&');
+  // ── Submit to FormAssembly via server-side proxy (handles session + CSRF) ─
+  var proxyParams = [
+    'firstName='    + encodeURIComponent(firstName),
+    'lastName='     + encodeURIComponent(lastName),
+    'email='        + encodeURIComponent(email),
+    'foundation='   + encodeURIComponent(foundation),
+    'foundationType=' + encodeURIComponent(userData.foundationType || ''),
+    'assetSize='    + encodeURIComponent(userData.assetSize || ''),
+    'score1='       + encodeURIComponent(scores[0]),
+    'score2='       + encodeURIComponent(scores[1]),
+    'score3='       + encodeURIComponent(scores[2]),
+    'score4='       + encodeURIComponent(scores[3])
+  ].join('&');
 
-      return fetch('https://exponentphilanthropy.tfaforms.net/api_v2/rest/workflow/processor', {
-        method: 'POST',
-        mode: 'no-cors',
-        headers: {'Content-Type': 'application/x-www-form-urlencoded'},
-        body: faParams
-      });
-    })
+  fetch('/fa-proxy.php', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+    body: proxyParams
+  })
     .catch(function() {})
     .finally(function() {
       document.getElementById('gateOverlay').remove();
