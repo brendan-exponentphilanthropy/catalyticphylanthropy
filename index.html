@@ -125,6 +125,23 @@ nav{
   font-size:1rem;color:rgba(255,255,255,0.65);
   line-height:1.85;max-width:700px;margin:0 auto;
 }
+.definition-reassurance{
+  font-size:0.97rem;color:rgba(255,255,255,0.75);
+  line-height:1.8;max-width:700px;margin:1rem auto 0;font-style:italic;
+}
+.cta-stat{
+  font-size:0.97rem;color:var(--slate);line-height:1.75;
+  background:var(--cream);border:1.5px solid var(--mist);
+  border-radius:10px;padding:1rem 1.5rem;margin-bottom:1.5rem;
+}
+.cta-stat strong{color:var(--charcoal);}
+.cta-card-lean{background:#f0fce6;}
+.cta-card-lean .cta-card-eyebrow{color:#5aaa1e;}
+.cta-card-lean .cta-card-title{color:var(--charcoal);}
+.cta-card-lean .cta-card-desc{color:var(--slate);}
+.cta-card-lean .cta-card-btn{background:#74C830;color:#1a2535;}
+.cta-card-lean .cta-card-btn:hover{background:#5aaa1e;color:#fff;transform:translateY(-2px);}
+
 
 /* ── FRAMEWORK SECTION ───────────────────────────────────────── */
 .framework-section{
@@ -189,7 +206,7 @@ nav{
 }
 .cta-inner{max-width:1100px;margin:0 auto;}
 .cta-grid{
-  display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:2.5rem;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;margin-top:2.5rem;
 }
 @media(max-width:640px){.cta-grid{grid-template-columns:1fr;}}
 .cta-card{
@@ -420,6 +437,7 @@ footer a:hover{text-decoration:underline;}
     <div class="section-eyebrow">Get Started</div>
     <h2 class="section-title">Where would you like to <em>begin?</em></h2>
     <p class="section-lead">Whether you want to assess where you are on your catalytic journey or explore the latest data on how lean funders are practicing Catalytic Philanthropy, we have a resource for you.</p>
+    <p class="cta-stat">In 2026, <strong>76% of lean foundations</strong> reported maintaining authentic relationships with the communities they serve, and <strong>63%</strong> have already streamlined their grant process. If you're just starting out, you're in good company.</p>
     <div class="cta-grid">
       <div class="cta-card cta-card-assessment">
         <div class="cta-card-eyebrow">Self-Assessment Tool</div>
@@ -432,6 +450,12 @@ footer a:hover{text-decoration:underline;}
         <h3 class="cta-card-title">How are lean funders practicing Catalytic Philanthropy?</h3>
         <p class="cta-card-desc">Explore data from the 2026 Foundation Operations and Management Report to see how foundations across the country are embracing Catalytic Philanthropy, and where opportunities remain.</p>
         <a class="cta-card-btn" href="/catalytic-philanthropy-2026">Explore Catalytic Philanthropy in 2026</a>
+      </div>
+      <div class="cta-card cta-card-lean">
+        <div class="cta-card-eyebrow">Getting Started</div>
+        <h3 class="cta-card-title">Little or no staff? Start here.</h3>
+        <p class="cta-card-desc">A shorter, lower-lift entry point into the Catalytic Philanthropy framework — built for foundations that don't have a lot of capacity to spare.</p>
+        <a class="cta-card-btn" href="/getting-started-lean-foundations">Explore the Quick Start Guide</a>
       </div>
     </div>
   </div>
