@@ -218,16 +218,26 @@ nav{
 .next-step{
   padding:1.5rem;background:var(--white);border:1.5px solid var(--mist);border-radius:12px;
   display:flex;flex-direction:column;gap:0.5rem;
+  text-decoration:none;color:inherit;cursor:pointer;
+  transition:border-color 0.2s,box-shadow 0.2s,transform 0.2s;
+}
+.next-step:hover{
+  border-color:var(--part-color);
+  box-shadow:0 6px 20px rgba(26,37,53,0.09);
+  transform:translateY(-2px);
+}
+.next-step:focus-visible{
+  outline:2px solid var(--part-color);outline-offset:3px;
 }
 .next-step-label{
   font-size:0.72rem;font-weight:700;letter-spacing:0.14em;
   text-transform:uppercase;color:var(--part-color);
 }
-.next-step a{
+.next-step-title{
   font-family:var(--serif);font-size:1rem;font-weight:700;color:var(--charcoal);
-  text-decoration:none;line-height:1.35;
+  line-height:1.35;transition:color 0.2s;
 }
-.next-step a:hover{color:var(--part-color);}
+.next-step:hover .next-step-title{color:var(--part-color);}
 .next-step p{font-size:0.88rem;color:var(--slate);line-height:1.65;}
 
 footer{
@@ -422,21 +432,21 @@ footer a{color:var(--green);text-decoration:none;}
     <h2 class="section-title">Ready to go <em>deeper?</em></h2>
     <p class="section-lead">When you're ready to move beyond this page, here's where to go next.</p>
     <div class="next-steps-grid">
-      <div class="next-step">
+      <a class="next-step" href="/catalytic-philanthropy-self-assessment">
         <div class="next-step-label">Full Assessment</div>
-        <a href="/catalytic-philanthropy-self-assessment">Take the 20-Question Self-Assessment</a>
+        <div class="next-step-title">Take the 20-Question Self-Assessment</div>
         <p>Answer 20 questions across all four components and get a detailed picture of your strengths and growth areas.</p>
-      </div>
-      <div class="next-step">
+      </a>
+      <a class="next-step" href="/catalytic-philanthropy-2026">
         <div class="next-step-label">2026 Report</div>
-        <a href="/catalytic-philanthropy-2026">See how lean funders are practicing this</a>
+        <div class="next-step-title">See how lean funders are practicing this</div>
         <p>Explore data from the 2026 Foundation Operations and Management Report and see where you stand nationally.</p>
-      </div>
-      <div class="next-step">
+      </a>
+      <a class="next-step" href="/">
         <div class="next-step-label">The Framework</div>
-        <a href="/">Explore the four components in depth</a>
+        <div class="next-step-title">Explore the four components in depth</div>
         <p>Dive into Leadership Virtues, Key Skills, Core Practices, and the Catalysts — each with reflection prompts and real examples.</p>
-      </div>
+      </a>
     </div>
   </div>
 </div>
