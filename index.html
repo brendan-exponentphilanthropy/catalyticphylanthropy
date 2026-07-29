@@ -135,12 +135,10 @@ nav{
   border-radius:10px;padding:1rem 1.5rem;margin-bottom:1.5rem;
 }
 .cta-stat strong{color:var(--charcoal);}
-.cta-card-lean{background:#f0fce6;}
-.cta-card-lean .cta-card-eyebrow{color:#5aaa1e;}
-.cta-card-lean .cta-card-title{color:var(--charcoal);}
-.cta-card-lean .cta-card-desc{color:var(--slate);}
-.cta-card-lean .cta-card-btn{background:#74C830;color:#1a2535;}
-.cta-card-lean .cta-card-btn:hover{background:#5aaa1e;color:#fff;transform:translateY(-2px);}
+.cta-card-lean{background:var(--blue);color:#fff;}
+.cta-card-lean .cta-card-eyebrow{color:rgba(255,255,255,0.55);}
+.cta-card-lean .cta-card-btn{background:rgba(255,255,255,0.15);color:#fff;border:2px solid rgba(255,255,255,0.25);}
+.cta-card-lean .cta-card-btn:hover{background:rgba(255,255,255,0.25);border-color:rgba(255,255,255,0.6);transform:translateY(-2px);}
 
 
 /* ── FRAMEWORK SECTION ───────────────────────────────────────── */
@@ -214,10 +212,10 @@ nav{
   overflow:hidden;display:flex;flex-direction:column;
 }
 .cta-card-assessment{
-  background:var(--blue);color:#fff;
+  background:var(--gold);color:#1a2535;
 }
 .cta-card-report{
-  background:var(--charcoal);color:#fff;
+  background:var(--blue-dark);color:#fff;
 }
 .cta-card::before{
   content:'';position:absolute;top:-40px;right:-40px;
@@ -243,11 +241,14 @@ nav{
   padding:0.75rem 1.5rem;border-radius:8px;
   text-decoration:none;transition:all 0.2s;align-self:flex-start;
 }
+.cta-card-assessment .cta-card-eyebrow{color:rgba(26,37,53,0.5);}
+.cta-card-assessment .cta-card-title{color:#1a2535;}
+.cta-card-assessment .cta-card-desc{color:rgba(26,37,53,0.7);}
 .cta-card-assessment .cta-card-btn{
-  background:#fff;color:var(--blue);
+  background:rgba(0,0,0,0.12);color:#1a2535;
 }
 .cta-card-assessment .cta-card-btn:hover{
-  background:var(--green);color:#fff;transform:translateY(-2px);
+  background:rgba(0,0,0,0.2);transform:translateY(-2px);
 }
 .cta-card-report .cta-card-btn{
   background:rgba(255,255,255,0.12);color:#fff;
@@ -439,6 +440,12 @@ footer a:hover{text-decoration:underline;}
     <p class="section-lead">Whether you want to assess where you are on your catalytic journey or explore the latest data on how lean funders are practicing Catalytic Philanthropy, we have a resource for you.</p>
     <p class="cta-stat">In 2026, <strong>76% of lean foundations</strong> reported maintaining authentic relationships with the communities they serve, and <strong>63%</strong> have already streamlined their grant process. If you're just starting out, you're in good company.</p>
     <div class="cta-grid">
+      <div class="cta-card cta-card-lean">
+        <div class="cta-card-eyebrow">Getting Started</div>
+        <h3 class="cta-card-title">Little or no staff? Start here.</h3>
+        <p class="cta-card-desc">A shorter, lower-lift entry point into the Catalytic Philanthropy framework — built for foundations that don't have a lot of capacity to spare.</p>
+        <a class="cta-card-btn" href="/getting-started-lean-foundations">Explore the Quick Start Guide</a>
+      </div>
       <div class="cta-card cta-card-assessment">
         <div class="cta-card-eyebrow">Self-Assessment Tool</div>
         <h3 class="cta-card-title">Where are you on your Catalytic Philanthropy journey?</h3>
@@ -450,12 +457,6 @@ footer a:hover{text-decoration:underline;}
         <h3 class="cta-card-title">How are lean funders practicing Catalytic Philanthropy?</h3>
         <p class="cta-card-desc">Explore data from the 2026 Foundation Operations and Management Report to see how foundations across the country are embracing Catalytic Philanthropy, and where opportunities remain.</p>
         <a class="cta-card-btn" href="/catalytic-philanthropy-2026">Explore Catalytic Philanthropy in 2026</a>
-      </div>
-      <div class="cta-card cta-card-lean">
-        <div class="cta-card-eyebrow">Getting Started</div>
-        <h3 class="cta-card-title">Little or no staff? Start here.</h3>
-        <p class="cta-card-desc">A shorter, lower-lift entry point into the Catalytic Philanthropy framework — built for foundations that don't have a lot of capacity to spare.</p>
-        <a class="cta-card-btn" href="/getting-started-lean-foundations">Explore the Quick Start Guide</a>
       </div>
     </div>
   </div>
