@@ -32,3 +32,33 @@ jobs:
           local_path: './.htaccess'
           remote_path: '/'
           sftp_only: true
+
+      - name: Deploy JS files via SFTP
+        uses: wlixcc/SFTP-Deploy-Action@v1.2.4
+        with:
+          server: ${{ secrets.SFTP_HOST }}
+          username: ${{ secrets.SFTP_USERNAME }}
+          password: ${{ secrets.SFTP_PASSWORD }}
+          local_path: './*.js'
+          remote_path: '/'
+          sftp_only: true
+
+      - name: Deploy PHP files via SFTP
+        uses: wlixcc/SFTP-Deploy-Action@v1.2.4
+        with:
+          server: ${{ secrets.SFTP_HOST }}
+          username: ${{ secrets.SFTP_USERNAME }}
+          password: ${{ secrets.SFTP_PASSWORD }}
+          local_path: './*.php'
+          remote_path: '/'
+          sftp_only: true
+
+      - name: Deploy SVG files via SFTP
+        uses: wlixcc/SFTP-Deploy-Action@v1.2.4
+        with:
+          server: ${{ secrets.SFTP_HOST }}
+          username: ${{ secrets.SFTP_USERNAME }}
+          password: ${{ secrets.SFTP_PASSWORD }}
+          local_path: './*.svg'
+          remote_path: '/'
+          sftp_only: true
