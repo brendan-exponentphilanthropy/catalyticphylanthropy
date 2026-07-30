@@ -119,7 +119,7 @@
         '<div class="ep-popup-title">Ready to put Catalytic Philanthropy into practice?</div>',
         '<p class="ep-popup-body">',
           'Our programs, workshops, and peer learning opportunities are built for lean funders ',
-          'who want to deepen their skills and connect with a community of catalytic leaders.',
+          'who want to deepen their skills and connect with a community of catalytic funders.',
         '</p>',
         '<a class="ep-popup-btn" style="background:#4882D0;" ',
           'href="https://exponentphilanthropy.org/events/" ',
