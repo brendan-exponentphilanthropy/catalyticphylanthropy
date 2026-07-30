@@ -62,3 +62,13 @@ jobs:
           local_path: './*.svg'
           remote_path: '/'
           sftp_only: true
+
+      - name: Deploy PNG files via SFTP
+        uses: wlixcc/SFTP-Deploy-Action@v1.2.4
+        with:
+          server: ${{ secrets.SFTP_HOST }}
+          username: ${{ secrets.SFTP_USERNAME }}
+          password: ${{ secrets.SFTP_PASSWORD }}
+          local_path: './*.png'
+          remote_path: '/'
+          sftp_only: true
