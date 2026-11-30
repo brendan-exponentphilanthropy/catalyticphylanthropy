@@ -1,25 +1,22 @@
 Options -MultiViews
 RewriteEngine On
 
-# Force HTTPS
-# Both conditions must hold before redirecting. The X-Forwarded-Proto check is
-# needed because TLS terminates at the openresty proxy in front of Apache -- if
-# %{HTTPS} reads "off" on every proxied request, the rule would loop forever.
-RewriteCond %{HTTPS} off
-RewriteCond %{HTTP:X-Forwarded-Proto} !=https
-RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+# TEMPORARY: Force HTTPS disabled because catalyticphilanthropy.net has no SSL certificate.
+# Restore these three lines once a certificate is installed.
+# RewriteCond %{HTTPS} off
+# RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 
 # Redirect old part-#-name URLs to new clean URLs (301 permanent)
-# Targets are absolute https:// -- Apache sits behind the TLS-terminating proxy,
-# so a relative target would emit an http:// Location and cost an extra hop.
-RewriteRule ^part-1-leadership-virtues(\.html)?$ https://%{HTTP_HOST}/leadership-virtues [R=301,L]
-RewriteRule ^part-2-key-skills(\.html)?$         https://%{HTTP_HOST}/key-skills [R=301,L]
-RewriteRule ^part-3-core-practices(\.html)?$     https://%{HTTP_HOST}/core-practices [R=301,L]
-RewriteRule ^part-4-the-catalysts(\.html)?$      https://%{HTTP_HOST}/the-catalysts [R=301,L]
+# TEMPORARY: targets are http:// while there is no SSL certificate.
+RewriteRule ^part-1-leadership-virtues(\.html)?$ http://%{HTTP_HOST}/leadership-virtues [R=301,L]
+RewriteRule ^part-2-key-skills(\.html)?$         http://%{HTTP_HOST}/key-skills [R=301,L]
+RewriteRule ^part-3-core-practices(\.html)?$     http://%{HTTP_HOST}/core-practices [R=301,L]
+RewriteRule ^part-4-the-catalysts(\.html)?$      http://%{HTTP_HOST}/the-catalysts [R=301,L]
 
 # Redirect .html URLs to clean URLs (301 permanent)
 RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/+(.+)\.html[\s?] [NC]
-RewriteRule ^ https://%{HTTP_HOST}/%1 [R=301,L]
+RewriteRule ^ http://%{HTTP_HOST}/%1 [R=301,L]
 
 # Serve .html file when clean URL is requested
 RewriteCond %{REQUEST_FILENAME} !-f
