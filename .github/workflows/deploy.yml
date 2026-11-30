@@ -20,7 +20,7 @@ jobs:
           username: ${{ secrets.SFTP_USERNAME }}
           password: ${{ secrets.SFTP_PASSWORD }}
           local_path: './*.html'
-          remote_path: '/'
+          remote_path: '/htdocs/'
           sftp_only: true
 
       - name: Deploy .htaccess via SFTP
@@ -30,7 +30,7 @@ jobs:
           username: ${{ secrets.SFTP_USERNAME }}
           password: ${{ secrets.SFTP_PASSWORD }}
           local_path: './.htaccess'
-          remote_path: '/'
+          remote_path: '/htdocs/'
           sftp_only: true
 
       - name: Deploy JS files via SFTP
@@ -40,7 +40,7 @@ jobs:
           username: ${{ secrets.SFTP_USERNAME }}
           password: ${{ secrets.SFTP_PASSWORD }}
           local_path: './*.js'
-          remote_path: '/'
+          remote_path: '/htdocs/'
           sftp_only: true
 
       - name: Deploy PHP files via SFTP
@@ -50,7 +50,7 @@ jobs:
           username: ${{ secrets.SFTP_USERNAME }}
           password: ${{ secrets.SFTP_PASSWORD }}
           local_path: './*.php'
-          remote_path: '/'
+          remote_path: '/htdocs/'
           sftp_only: true
 
       - name: Deploy SVG files via SFTP
@@ -60,7 +60,7 @@ jobs:
           username: ${{ secrets.SFTP_USERNAME }}
           password: ${{ secrets.SFTP_PASSWORD }}
           local_path: './*.svg'
-          remote_path: '/'
+          remote_path: '/htdocs/'
           sftp_only: true
 
       - name: Deploy PNG files via SFTP
@@ -70,5 +70,5 @@ jobs:
           username: ${{ secrets.SFTP_USERNAME }}
           password: ${{ secrets.SFTP_PASSWORD }}
           local_path: './*.png'
-          remote_path: '/'
+          remote_path: '/htdocs/'
           sftp_only: true
